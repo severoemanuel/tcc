@@ -1,0 +1,6 @@
+"modelo","variavel_dependente","observacoes","especificacao_selecionada"
+"Retorno excedente acumulado em t+1 (90 dias)","excess_return_t_mais_1",13565,"within"
+"Retorno excedente acumulado em t+2 (180 dias)","excess_return_t_mais_2",13568,"within"
+"Retorno excedente acumulado em t+3 (270 dias)","excess_return_t_mais_3",13566,"within"
+"Retorno excedente acumulado em t+4 (360 dias)","excess_return_t_mais_4",13265,"within"
+"Retorno excedente acumulado em 12 meses (365 dias)","excess_return_acumulado_12m",13261,"within"

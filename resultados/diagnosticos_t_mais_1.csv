@@ -1,0 +1,7 @@
+"test","statistic","p_value","status","details"
+"F de Chow (pooled vs. efeitos fixos)",1.24513560381069,0.00147737386233948,"ok",""
+"LM de Breusch-Pagan (efeitos aleatórios)",0.0613794842662695,0.804328746127705,"ok",""
+"Hausman (efeitos fixos vs. aleatórios)",291.490833467443,0.0000000000000000000000000000000000000000000000000000000000000741539510206273,"ok",""
+"Wooldridge (autocorrelação)",2.67764485777303,0.101789942392722,"ok",""
+"Pesaran CD (dependência transversal)",75.3284420904589,0,"ok",""
+"Wald modificado (heterocedasticidade por firma)",3399.45864314438,0,"ok",""

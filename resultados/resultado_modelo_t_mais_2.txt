@@ -1,0 +1,35 @@
+Modelo: Retorno excedente acumulado em t+2 (180 dias)
+Especificação selecionada: within
+R-quadrado (Within R²): 0.13949  | R² Ajustado: 0.11671 
+Retorno da ação: Yahoo Finance Adjusted Close, quando disponível.
+Janela de informação: dados contábeis com lag de 45 dias.
+Observações do painel: 13568
+
+
+t test of coefficients:
+
+                          Estimate Std. Error t value             Pr(>|t|)    
+quality                  0.0102175  0.0051742  1.9747              0.04832 *  
+value                   -0.0182050  0.0076018 -2.3948              0.01664 *  
+market_premium_t_mais_2  0.8939675  0.0841194 10.6274 < 0.0000000000000002 ***
+momentum_medium          0.0096514  0.0143368  0.6732              0.50084    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+
+Testes diagnósticos:
+                                            test   statistic      p_value
+            F de Chow (pooled vs. efeitos fixos)    2.378403  4.70892e-39
+        LM de Breusch-Pagan (efeitos aleatórios)  106.179104  6.73632e-25
+          Hausman (efeitos fixos vs. aleatórios)  918.469337 1.65919e-197
+                     Wooldridge (autocorrelação) 2020.259549            0
+            Pesaran CD (dependência transversal)   76.985852            0
+ Wald modificado (heterocedasticidade por firma) 3611.927161            0
+ status details
+     ok        
+     ok        
+     ok        
+     ok        
+     ok        
+     ok        

@@ -1,0 +1,40 @@
+Modelo: Retorno excedente acumulado em 12 meses (365 dias)
+Especificação selecionada: within
+R-quadrado (Within R²): 0.12409  | R² Ajustado: 0.10034 
+Retorno da ação: Yahoo Finance Adjusted Close, quando disponível.
+Janela de informação: dados contábeis com lag de 45 dias.
+Observações do painel: 13261
+
+
+t test of coefficients:
+
+                               Estimate Std. Error t value             Pr(>|t|)
+quality                       0.0096501  0.0089962  1.0727              0.28343
+value                        -0.0286422  0.0116273 -2.4633              0.01378
+market_premium_acumulado_12m  1.0069041  0.1073111  9.3830 < 0.0000000000000002
+momentum_medium              -0.0069631  0.0221668 -0.3141              0.75343
+                                
+quality                         
+value                        *  
+market_premium_acumulado_12m ***
+momentum_medium                 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+
+Testes diagnósticos:
+                                            test    statistic      p_value
+            F de Chow (pooled vs. efeitos fixos)     4.395171 6.52483e-136
+        LM de Breusch-Pagan (efeitos aleatórios)   893.812350 2.17243e-196
+          Hausman (efeitos fixos vs. aleatórios) 15981.899790            0
+                     Wooldridge (autocorrelação)  6047.620352            0
+            Pesaran CD (dependência transversal)    87.037635            0
+ Wald modificado (heterocedasticidade por firma)  5359.301765            0
+ status details
+     ok        
+     ok        
+     ok        
+     ok        
+     ok        
+     ok        

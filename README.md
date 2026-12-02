@@ -1,0 +1,3 @@
+# TCC
+
+Este repositório tem o objetivo de mostrar os resultados do meu TCC com o arquivo principal sendo `analise_tcc_base_cvm.r` com a aplicação do modelo, `stock_cvm_data_rows.csv` é o backup de uma base de dados própria de minha autoria com dados trimestrais vindos do portal da CVM com fallback de dados do yahooFinance. Ao executar o arquivo principal, uma pasta `resultados` deve aparecer com todos os resultados vindos do script.
